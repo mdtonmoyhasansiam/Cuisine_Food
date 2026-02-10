@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Google font -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400;1,500;1,700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Tailwind and Daisy UI -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@3.5.1/dist/full.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            clifford: "#da373d",
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- swipper js -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+  <title>Cuisine Food</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="relative overflow-hidden">
+    <div class="max-w-7xl mx-6 md:mx-8 xl:mx-auto">
+      <!-- Navbar -->
+      <nav class="navbar bg-slate-700 bg-opacity-100 2xl:bg-opacity-0">
+
+        <div class="navbar-start">
+          <div class="dropdown">
+            <label tabindex="0" class="btn btn-ghost lg:hidden">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-slate-50" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
+              </svg>
+            </label>
+            <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 font-semibold shadow bg-base-100 rounded-box w-52">
+              <li class=""><a>Home</a></li>
+              <li class=""><a>About us</a></li>
+              <li class=""><a>Menu</a></li>
+              <li class=""><a>Blog</a></li>
+              <li class=""><a>Contacts</a></li>
+            </ul>
+          </div>
+          <a class="cursor-pointer"><img src="./Img/navbar/logo.png" alt="" /></a>
+        </div>
+
+        <div class="navbar-center hidden lg:flex">
+          <ul class="menu menu-horizontal px-1 text-slate-100 2xl:text-slate-700">
+            <li class=""><a>Home</a></li>
+            <li class=""><a>About us</a></li>
+            <li class=""><a>Menu</a></li>
+            <li class=""><a>Blog</a></li>
+            <li class=""><a>Contacts</a></li>
+          </ul>
+        </div>
+
+        <div class="navbar-end gap-4">
+          <a href=""><img src="./Img/navbar/Vector.png" alt="" /></a>
+          <a href=""><img src="./Img/navbar/Vector-1.png" alt="" /></a>
+        </div>
+      </nav>
+
+      <!-- Hero section -->
+      <section class="h-[92vh] flex items-center justify-center overflow-hidden">
+        <div class="grid grid-cols-12">
+          <div class="space-y-6 col-span-12 xl:col-span-6">
+            <h2 class="font-bold text-[45px] md:text-[82px] my-color-secondary">
+              Enjoy <span class="my-color-primary">Delicious Food</span> In
+              Your Healthy Life
+            </h2>
+            <p class="my-color-secondary">
+              combined with a handful of model sentence structures, to generate Lorem Ipsum which looks reasonable. The
+              generated Lorem Ipsum is therefore always free from repetition, injected humour, or non-characteristic
+              words therefore.
+            </p>
+            <button class="my-btn-one flex items-center justify-center gap-4 group">
+              View menu
+              <span class="group-hover:translate-x-3 transition"><i class="fa-solid fa-arrow-right-long"></i></span>
+            </button>
+          </div>
+
+          <!-- TODO: issue on two photo on ellipse line -->
+          <div class="col-span-0 xl:col-span-6">
+            <img src="./Img/HeroSection/Group 1.png" class="absolute -z-10 top-[611px] left-[1116px]" />
+            <img src="./Img/HeroSection/Group 2.png" class="absolute -z-10 top-[117px] left-[1116px]" />
+            <img src="./Img/HeroSection/Group 3.png" class="absolute -z-10 top-[358px] left-[993px]" />
+            <img src="./Img/HeroSection/Ellipse 1.png" class="absolute -z-30 top-[93px] left-[1058px]" />
+            <img src=" ./Img/HeroSection/pngegg (4) 2.png"
+              class="h-[445px] w-[448px] absolute top-[224px] left-[1150px]" />
+            <img src="./Img/HeroSection/Group 4.png" class="absolute -z-5 top-[572px] left-[1451px]" />
+            <img src="./Img/HeroSection/Group 5.png" class="absolute -z-5 top-[90px] left-[1310px]" />
+            <img src="./Img/HeroSection/leafHomepage.png" class="absolute -z-10 top-[80px] left-0" />
+            <img src="./Img/HeroSection/tomato.png" class="absolute -z-10 top-[265px] left-[1655px]" />
+            <img src="./Img/HeroSection/leafBannerRight.png" class="absolute -z-10 top-0 right-0" />
+          </div>
+        </div>
+
+        <!-- hero right -->
+        <div class="my-bg-secondary w-[560px] h-full absolute right-0 top-0 -z-20 hidden 2xl:block"></div>
+      </section>
+    </div>
+  </header>
+
+  <!-- Popular dishes -->
+  <section class="py-28 relative overflow-hidden popular-dishes">
+    <h2 class="text-[64px] my-color-secondary mb-10 text-center font-bold">
+      Popular <span class="my-color-primary">Dishes</span>
+    </h2>
+
+    <!-- swiper sliders -->
+    <div #swiperRef="" class="swiper mySwiper px-8">
+      <div class="swiper-wrapper py-[80px] xl:pb-[50px]">
+
+        <!-- swiper slide -->
+        <div class="swiper-slide">
+          <div class="w-full min-h-[280px] text-left my-shadow  rounded-lg p-8 space-y-8">
+
+            <img src="./Img/popular-dishes/popular-dishes-one.png" alt="" class="mx-auto h-[260px] w-auto" />
+            <div class="space-y-8 p-4">
+              <div class="flex gap-3 items-center justify-between">
+                <div>
+                  <h2 class="text-[18px] md:text-[22px] xl:text-[30px] my-color-secondary font-semibold">
+                    Teriyaki Beef
+                  </h2>
+                  <p class="opacity-50">With Sticky White</p>
+                </div>
+                <span
+                  class="h-[50px] w-[50px] flex items-center justify-center rounded-full bg-slate-300 my-color-primary"><i
+                    class="fa-solid fa-heart"></i></span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-[18px] md:text-[22px] xl:text-[30px] my-color-secondary font-semibold">$ 15.99</span>
+                <span
+                  class="my-bg-primary h-[50px] w-[50px] text-xl lg:text-3xl flex items-center justify-center rounded-full text-slate-50"><i
+                    class="fa-solid fa-plus"></i></span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- swiper slide -->
+        <div class="swiper-slide">
+          <div class="w-full min-h-[280px] text-left my-shadow  rounded-lg p-8 space-y-8">
+
+            <img src="./Img/popular-dishes/popular-dishes-two.png" alt="" class="mx-auto h-[260px] w-auto" />
+            <div class="space-y-8 p-4">
+              <div class="flex gap-3 items-center justify-between">
+                <div>
+                  <h2 class="text-[18px] md:text-[22px] xl:text-[30px] my-color-secondary font-semibold">
+                    Yakitori Duck
+                  </h2>
+                  <p class="opacity-50">Tender Shredded Duck</p>
+                </div>
+                <span
+                  class="h-[50px] w-[50px] flex items-center justify-center rounded-full bg-slate-300 my-color-primary"><i
+                    class="fa-solid fa-heart"></i></span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-[18px] md:text-[22px] xl:text-[30px] my-color-secondary font-semibold">$ 20.50</span>
+                <span
+                  class="my-bg-primary h-[50px] w-[50px] text-xl lg:text-3xl flex items-center justify-center rounded-full text-slate-50"><i
+                    class="fa-solid fa-plus"></i></span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- swiper slide -->
+        <div class="swiper-slide">
+          <div class="w-full min-h-[280px] text-left my-shadow  rounded-lg p-8 space-y-8">
+
+            <img src="./Img/popular-dishes/popular-dishes-threepng.png" alt="" class="mx-auto h-[260px] w-auto" />
+            <div class="space-y-8 p-4">
+              <div class="flex gap-3 items-center justify-between">
+                <div>
+                  <h2 class="text-[18px] md:text-[22px] xl:text-[30px] my-color-secondary font-semibold">
+                    Italian Pasta
+                  </h2>
+                  <p class="opacity-50">Pasta with Tomato Sauce</p>
+                </div>
+                <span
+                  class="h-[50px] w-[50px] flex items-center justify-center rounded-full bg-slate-300 my-color-primary"><i
+                    class="fa-solid fa-heart"></i></span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-[18px] md:text-[22px] xl:text-[30px] my-color-secondary font-semibold">$ 10</span>
+                <span
+                  class="my-bg-primary h-[50px] w-[50px] text-xl lg:text-3xl flex items-center justify-center rounded-full text-slate-50"><i
+                    class="fa-solid fa-plus"></i></span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- swiper slide -->
+        <div class="swiper-slide">
+          <div class="w-full min-h-[280px] text-left my-shadow  rounded-lg p-8 space-y-8">
+
+            <img src="./Img/popular-dishes/popular-dishes-two.png" alt="" class="mx-auto h-[260px] w-auto" />
+            <div class="space-y-8 p-4">
+              <div class="flex gap-3 items-center justify-between">
+                <div>
+                  <h2 class="text-[18px] md:text-[22px] xl:text-[30px] my-color-secondary font-semibold">
+                    Grilled Salmon
+                  </h2>
+                  <p class="opacity-50">With Sticky White</p>
+                </div>
+                <span
+                  class="h-[50px] w-[50px] flex items-center justify-center rounded-full bg-slate-300 my-color-primary"><i
+                    class="fa-solid fa-heart"></i></span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-[18px] md:text-[22px] xl:text-[30px] my-color-secondary font-semibold">$ 26.99</span>
+                <span
+                  class="my-bg-primary h-[50px] w-[50px] text-xl lg:text-3xl flex items-center justify-center rounded-full text-slate-50"><i
+                    class="fa-solid fa-plus"></i></span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+
+      </div>
+      <div class="swiper-button-next left-[66%] -translate-x-3 -translate-y-9 top-full xl:top-1/2 xl:-translate-y-0">
+        <span class="text-2xl"><i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+      <div class="swiper-button-prev left-[31%] translate-x-3 -translate-y-10 top-full xl:top-1/2 xl:-translate-y-0">
+        <span class="text-2xl"><i class="fa-solid fa-arrow-left"></i></span>
+      </div>
+    </div>
+
+    <!-- bg elem -->
+    <img src="./Img/backgroundElement/redChilly.png" class="absolute left-0 top-[5px] w-[219px] h-[275px]" />
+    <img src="./Img/backgroundElement/leaf.png" class="absolute left-[500px] top-[80px] h-[98px] w-[98px]" />
+    <img src="./Img/backgroundElement/image 21.png" class="absolute right-0 top-[80px]" />
+  </section>
+
+  <!-- Discount section -->
+  <section class="special-offer py-20">
+    <div
+      class="max-w-7xl mx-6 md:mx-8 xl:mx-auto my-shadow rounded-[20px] grid grid-cols-1 xl:grid-cols-2 gap-16 lg:gap-28 py-16 px-12">
+      <!-- discount left -->
+      <div class="md:flex gap-3 items-center">
+        <img src="./Img/specialOffer.png" alt="special-offer" class="flex-1 mx-auto" />
+        <div class="w-2/6 space-y-3 font-semibold">
+          <div>
+            <span class="font-bold text-xl">Only For</span>
+            <span class="my-color-primary font-bold text-xl md:text-3xl block">Vegetables</span>
+          </div>
+          <div>
+            <span>Regular Price :</span>
+            <span class="my-color-primary text-lg block">$120</span>
+          </div>
+          <div>
+            <span>Offer Price :</span>
+            <span class="my-color-primary text-lg block">$120</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- discount right -->
+      <div class="space-y-2">
+        <h3 class="my-color-secondary font-semibold text-xl lg:text-3xl text-right">
+          Special Offer
+        </h3>
+        <h2 class="my-color-primary font-bold text-[50px] md:text-[90px] xl:text-[128px] text-right">
+          50% OFF
+        </h2>
+        <p class="my-color-secondary opacity-70">
+          Combined with a handful of model sentence structures, to generate Lorem Ipsum which looks reasonable. The
+          generated Lorem Ipsum is therefore always free from repetition, injected humor, or non-characteristic words
+          therefore.
+        </p>
+        <div class="text-right space-y-3">
+          <p class="text-lg my-color-primary font-semibold">Use Coupon: WE54QDS5</p>
+          <button class="my-btn-one ">Order Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- reserve table section -->
+  <section class="py-14 md:py-24 relative">
+    <div class="grid grid-cols-12 gap-12 items-center max-w-7xl mx-6 md:mx-8 xl:mx-auto">
+      <div class="space-y-4 col-span-12 md:col-span-6 xl:col-span-7 pr-0  md:pr-12 lg:pr-28">
+        <h2 class="font-bold text-[38px] lg:text-[48px] my-color-secondary md:leading-[72px]">Do You Have Any Dinner
+          Plan Today ? <span class="my-color-primary">Reserve
+            Your Table</span></h2>
+        <p> combined with a handful of model sentence structures, to generate Lorem Ipsum
+          which looks reasonable. The generated Lorem Ipsum is therefore always free
+          from repetition, injected humour, or non-characteristic words therefore.</p>
+        <button class="my-btn-one !mt-4">Make reservation</button>
+      </div>
+
+      <div class="col-span-12 md:col-span-6 xl:col-span-5">
+        <img src="./Img/reserveTable.png" alt="reserve table" class="mx-auto">
+      </div>
+    </div>
+
+    <!-- bg elem -->
+    <img src="./Img/backgroundElement/leaf4.png" alt="leaf-4" class="absolute -z-10 left-2 top-1/2 -translate-y-6">
+
+  </section>
+
+  <!-- clients review section -->
+  <section class="py-16 clients-review-section">
+    <h2 class="text-[64px] my-color-secondary mb-10 text-center font-bold">
+      Our Clients <span class="my-color-primary">Review</span>
+    </h2>
+
+    <!-- swiper sliders -->
+    <div #swiperRef="" class="swiper mySwiper px-8">
+      <div class="swiper-wrapper pt-[30px] pb-[80px] xl:pb-[50px]">
+
+        <!-- swiper slide -->
+        <div class="swiper-slide">
+          <div class="w-full min-h-[280px] text-left my-shadow  rounded-lg p-8 space-y-8">
+            <!-- client user -->
+            <div class="flex gap-3 items-center">
+              <img src="./Img/client/images (1).jpg" alt="client-1"
+                class="!h-16 !w-16 rounded-full border-2 border-green-500">
+              <div class="space-y-2">
+                <h2 class="font-semibold">Danial potter</h2>
+                <p>Product designer</p>
+              </div>
+            </div>
+            <p>I Believe in Lifelong learning and this is
+              a great place to learn from experts. I have
+              learned a lot and recommended it to all my
+              friends.</p>
+            <!-- rating -->
+            <div class="flex items-center gap-3">
+              <div class="rating">
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" checked />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+              </div>
+              <span class="my-color-secondary">(3.00)</span>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- swiper slide -->
+        <div class="swiper-slide">
+          <div class="w-full min-h-[280px] text-left my-shadow  rounded-lg p-8 space-y-8">
+            <!-- client user -->
+            <div class="flex gap-3 items-center">
+              <img src="./Img/client/1676900178931.jpg" alt="client-1"
+                class="!h-16 !w-16 rounded-full border-2 border-green-500">
+              <div class="space-y-2">
+                <h2 class="font-semibold">Albert Cole</h2>
+                <p>Designer</p>
+              </div>
+            </div>
+            <p>I Believe in Lifelong learning and this is
+              a great place to learn from experts. I have
+              learned a lot and recommended it to all my
+              friends.</p>
+            <!-- rating -->
+            <div class="flex items-center gap-3">
+              <div class="rating">
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" checked />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+              </div>
+              <span class="my-color-secondary">(4.00)</span>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- swiper slide -->
+        <div class="swiper-slide">
+          <div class="w-full min-h-[280px] text-left my-shadow  rounded-lg p-8 space-y-8">
+            <!-- client user -->
+            <div class="flex gap-3 items-center">
+              <img src="./Img/client/images (2).jpg" alt="client-1"
+                class="!h-16 !w-16 rounded-full border-2 border-green-500">
+              <div class="space-y-2">
+                <h2 class="font-semibold">Alison Dawn</h2>
+                <p>Developer</p>
+              </div>
+            </div>
+            <p>I Believe in Lifelong learning and this is
+              a great place to learn from experts. I have
+              learned a lot and recommended it to all my
+              friends.</p>
+            <!-- rating -->
+            <div class="flex items-center gap-3">
+              <div class="rating">
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" checked />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+              </div>
+              <span class="my-color-secondary">(3.00)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- swiper slide -->
+        <div class="swiper-slide">
+          <div class="w-full min-h-[280px] text-left my-shadow  rounded-lg p-8 space-y-8">
+            <!-- client user -->
+            <div class="flex gap-3 items-center">
+              <img src="./Img/client/images (3).jpg" alt="client-1"
+                class="!h-16 !w-16 rounded-full border-2 border-green-500">
+              <div class="space-y-2">
+                <h2 class="font-semibold">Brian Lee</h2>
+                <p>Motion graphic</p>
+              </div>
+            </div>
+            <p>I Believe in Lifelong learning and this is
+              a great place to learn from experts. I have
+              learned a lot and recommended it to all my
+              friends.</p>
+            <!-- rating -->
+            <div class="flex items-center gap-3">
+              <div class="rating">
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" checked />
+              </div>
+              <span class="my-color-secondary">(5.00)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- swiper slide -->
+        <div class="swiper-slide">
+          <div class="w-full min-h-[280px] text-left my-shadow  rounded-lg p-8 space-y-8">
+            <!-- client user -->
+            <div class="flex gap-3 items-center">
+              <img src="./Img/client/images.jpg" alt="client-1"
+                class="!h-16 !w-16 rounded-full border-2 border-green-500">
+              <div class="space-y-2">
+                <h2 class="font-semibold">Harry Potter</h2>
+                <p>Digital Marketer</p>
+              </div>
+            </div>
+            <p>I Believe in Lifelong learning and this is
+              a great place to learn from experts. I have
+              learned a lot and recommended it to all my
+              friends.</p>
+            <!-- rating -->
+            <div class="flex items-center gap-3">
+              <div class="rating">
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" checked />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-[#FF5F1B]" />
+              </div>
+              <span class="my-color-secondary">(3.00)</span>
+            </div>
+
+          </div>
+        </div>
+
+
+      </div>
+      <div class="swiper-button-next left-[66%] -translate-x-3 -translate-y-9 top-full xl:top-1/2 xl:-translate-y-0">
+      </div>
+      <div class="swiper-button-prev left-[31%] translate-x-3 -translate-y-10 top-full xl:top-1/2 xl:-translate-y-0">
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Our chef section -->
+  <section class="py-16 chef-section">
+    <h2 class="text-[64px] my-color-secondary mb-10 text-center font-bold">
+      Our <span class="my-color-primary">Chef's</span>
+    </h2>
+
+
+    <!-- swiper sliders -->
+    <div #swiperRef="" class="swiper mySwiper px-8">
+      <div class="swiper-wrapper py-[80px] xl:pb-[50px]">
+
+        <!-- swiper slide -->
+        <div class="swiper-slide">
+          <div class="w-full min-h-[280px] text-left my-shadow  rounded-lg">
+            <img src="./Img/chefs/chef-four.png" alt="client-1"
+              class="rounded-t border-2 border-green-500 w-full h-[350px]">
+            <div class="space-y-2 px-3 py-5 text-center">
+              <h2 class="font-semibold text-lg">Helena Rizzo</h2>
+              <p>Michelin-starred restaurant</p>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- swiper slide -->
+        <div class="swiper-slide">
+          <div class="w-full min-h-[280px] text-left my-shadow  rounded-lg">
+            <img src="./Img/chefs/chef-one.png" alt="client-1"
+              class="rounded-t border-2 border-green-500 w-full h-[350px]">
+            <div class="space-y-2 px-3 py-5 text-center">
+              <h2 class="font-semibold text-lg">Clare Smyth</h2>
+              <p>Michelin-starred restaurant</p>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- swiper slide -->
+        <div class="swiper-slide">
+          <div class="w-full min-h-[280px] text-left my-shadow  rounded-lg">
+            <img src="./Img/chefs/chef-three.png" alt="client-1"
+              class="rounded-t border-2 border-green-500 w-full h-[350px]">
+            <div class="space-y-2 px-3 py-5 text-center">
+
+              <h2 class="font-semibold text-lg">Jamie Oliver</h2>
+              <p>Michelin-starred restaurant</p>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- swiper slide -->
+        <div class="swiper-slide">
+          <div class="w-full min-h-[280px] text-left my-shadow  rounded-lg">
+            <img src="./Img/chefs/chef-two.png" alt="client-1"
+              class="rounded-t border-2 border-green-500 w-full h-[350px]">
+            <div class="space-y-2 px-3 py-5 text-center">
+
+              <h2 class="font-semibold text-lg">Wolfgang Puck</h2>
+              <p>Michelin-starred restaurant</p>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="swiper-button-next left-[66%] -translate-y-9 top-full xl:top-1/2 xl:-translate-y-0">
+          <span class="text-2xl"><i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+        <div class="swiper-button-prev left-[31%] -translate-y-10 top-full xl:top-1/2 xl:-translate-y-0">
+          <span class="text-2xl"><i class="fa-solid fa-arrow-left"></i></span>
+        </div>
+      </div>
+
+  </section>
+
+  <!-- browser catalog section -->
+  <section class="special-offer py-20 relative overflow-hidden">
+    <div
+      class="max-w-7xl mx-6 md:mx-8 xl:mx-auto my-shadow rounded-[20px] grid grid-cols-1 xl:grid-cols-2 gap-16 items-center lg:gap-28 py-16 px-12">
+      <!-- catalog left -->
+      <div>
+        <ul class="text-lg text-[#A1A1A1] space-y-4 catalog-services pr-4 md:pr-16">
+          <li>
+            <div>Browse our catalog and select a
+              service or product</div>
+          </li>
+          <li class="bg-[#FF5F1B] bg-opacity-30 my-color-secondary active-catalog">
+            <div>
+              <p class="my-color-primary">Book your slot with payment</p>
+              We put your money on hold in a safe place
+              until you confirm completion
+            </div>
+          </li>
+          <li>
+            <div>The magic begins</div>
+          </li>
+          <li>
+            <div>Confirm completion</div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- catalog right -->
+      <div>
+        <img src="./Img/reserveTable.png" alt="catalog-right" class="mx-auto">
+      </div>
+    </div>
+    <img src="./Img/backgroundElement/leaf.png" alt="catalog-leaf" class="absolute -z-10 -right-6 bottom-12">
+  </section>
+
+  <!-- Welcome to our restaurant section -->
+  <section class="py-16 relative">
+    <div class="max-w-7xl mx-6 md:mx-8 xl:mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+      <div>
+        <img src="./Img/welcomeResChef.png" alt="">
+      </div>
+      <div class="space-y-4">
+        <h2 class="font-bold text-[35px] md:text-[48px] my-color-secondary leading-[72px]">
+          Welcome to our <br> <span class="my-color-primary">Restaurant</span>
+        </h2>
+        <p>combined with a handful of model sentence structures, to generate Lorem Ipsum which looks reasonable. The
+          generated Lorem Ipsum is therefore always free from repetition, injected humor, or non-characteristic words
+          therefore. Combined with a handful of model sentence structures, to generate Lorem Ipsum which looks
+          reasonable. The generated Lorem Ipsum is therefore always free from repetition, injected humor, or
+          non-characteristic words therefore. Combined with a handful of model sentence structures, to generate Lorem
+          Ipsum which looks reasonable. The generated Lorem Ipsum is therefore always free from repetition, injected
+          humor, or non-characteristic words therefore.</p>
+        <button class="my-btn-one">Make reservation</button>
+      </div>
+    </div>
+
+    <!-- bg elem -->
+    <img src="./Img/backgroundElement/image20.png" alt="img-20" class="absolute -z-10 top-6 left-0">
+
+  </section>
+
+  <!-- Mobile app section -->
+  <section class="py-16 bg-[#FF5F1B] bg-opacity-30">
+    <div class="max-w-7xl mx-6 md:mx-8 xl:mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-center justify-between">
+      <div class="space-y-4">
+        <h2 class="font-bold text-[35px] md:text-[48px] my-color-secondary leading-[72px]">Never Feel Hungry <br>
+          <span class="my-color-primary">Download Our Mobile App</span>
+          Enjoy Delicious Foods
+        </h2>
+        <p>combined with a handful of model sentence structures, to generate
+          Lorem Ipsum which looks reasonable. The generated Lorem Ipsum is therefore always free from repetition,
+          injected humour, or non-characteristic words therefore.</p>
+        <div class="flex gap-4">
+          <a href=""><img src="./Img/AppSection/appStoreBtn.png" alt=""></a>
+          <a href=""><img src="./Img/AppSection/playStoreBtn.png" alt=""></a>
+        </div>
+      </div>
+      <div>
+        <img src="./Img/AppSection/mobileApp.png" alt="mobile app" class="mx-auto">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="my-bg-secondary text-slate-300 mt-24">
+    <div class="max-w-7xl mx-6 md:mx-8 xl:mx-auto">
+
+      <!-- footer top -->
+      <div class="py-8 md:py-14 grid grid-cols-12 gap-10">
+
+        <div class="space-y-4 col-span-12 md:col-span-6 xl:col-span-5">
+          <h2 class="font-bold text-2xl my-color-primary">Secure your place on the waiting list now and
+            test our real estate software exclusively </h2>
+          <p class="pr-10 md:pr-16">Get a status update about our
+            software every 1-2 months
+            and find out directly when
+            our trial version is available.
+            Of course, you can
+            unsubscribe at any time</p>
+          <div class="flex w-full">
+            <input type="text" placeholder="Enter Your Email" class="border border-[#FF5F1B] flex-1 px-2" />
+            <button class="my-btn-one rounded rounded-l-none max-w-max px-3">
+              Join waiting - List
+            </button>
+          </div>
+        </div>
+
+        <div class="space-y-4 col-span-6 md:col-span-6 xl:col-span-2">
+          <h2 class="font-bold text-2xl my-color-primary">Service</h2>
+          <ul class="space-y-3">
+            <li><a href="">Find Home</a></li>
+            <li><a href="">Home</a></li>
+            <li><a href="">House</a></li>
+            <li><a href="">Furniture</a></li>
+            <li><a href="">Clean</a></li>
+            <li><a href="">sell Property</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-4 col-span-6 md:col-span-6 xl:col-span-2">
+          <h2 class="font-bold text-2xl my-color-primary">Support</h2>
+          <ul class="space-y-3">
+            <li><a href="">Support</a></li>
+            <li><a href="">How to Order</a></li>
+            <li><a href="">Where We Deliver</a></li>
+            <li><a href="">FAQs</a></li>
+            <li><a href="">Contact</a></li>
+            <li><a href="">Terms and Conditionals</a></li>
+            <li><a href="">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-4 col-span-12 md:col-span-6 xl:col-span-3">
+          <h2 class="font-bold text-2xl my-color-primary">Property Management</h2>
+          <ul class="space-y-3">
+            <li class="flex gap-2">
+              <span class="text-xl"><i class="fa-solid fa-location-dot"></i></span>
+              <div>
+                <p>63764 Lalbag Road,Dhaka-1000</p>
+                <p>Get Directions</p>
+              </div>
+            </li>
+            <li class="flex gap-2">
+              <span class="text-xl"><i class="fa-solid fa-phone"></i></span>
+              <p>+0584 55487 554</p>
+            </li>
+            <li class="flex gap-2">
+              <span class="text-xl"><i class="fa-regular fa-envelope"></i></span>
+              <p>mail@gmail.com</p>
+            </li>
+            <li class="flex gap-2">
+              <span class="text-xl"><i class="fa-solid fa-business-time"></i></span>
+              <p>Sat-Fri : 7am-12pm, Mon-Fri:*am-12pm</p>
+            </li>
+          </ul>
+          <div class="my-color-primary flex gap-3">
+            <span class="scale-120 hover:scale-125 transition cursor-pointer"><i
+                class="fa-brands fa-youtube"></i></span>
+            <span class="scale-120 hover:scale-125 transition cursor-pointer"><i
+                class="fa-brands fa-facebook-f"></i></span>
+            <span class="scale-120 hover:scale-125 transition cursor-pointer"><i
+                class="fa-brands fa-twitter"></i></span>
+            <span class="scale-120 hover:scale-125 transition cursor-pointer"><i class="fa-solid fa-g"></i></span>
+          </div>
+        </div>
+
+      </div>
+
+
+      <!-- footer bottom -->
+      <div class="border-t-[1px] border-[#FF5F1B] py-4 flex gap-10 justify-center text-[#ff5f1b9a] font-semibold">
+        <a href="">@My Company</a>
+        <a href="">Impressum</a>
+        <a href="">AGB</a>
+        <a href="">Datenschutzbedingungen</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+<!-- Initialize Swiper -->
+<script>
+  var swiper = new Swiper(".mySwiper", {
+    // slidesPerView: 3,
+    breakpoints: {
+      // when window width is >= 640px
+      640: {
+        slidesPerView: 1,
+      },
+      // when window width is >= 768px
+      768: {
+        slidesPerView: 2,
+      },
+      // when window width is >= 1000px
+      1000: {
+        slidesPerView: 3,
+      },
+    },
+    centeredSlides: false,
+    spaceBetween: 80,
+    pagination: {
+      el: ".swiper-pagination",
+      type: "fraction",
+    },
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+  });
+</script>
+
+
+</html>
